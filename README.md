@@ -50,24 +50,24 @@
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/zhuwenbing/porkbun-ddns">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=zhuwenbing&repo=porkbun-ddns&theme=tokyonight&hide_border=true" />
+        <img src="https://img.shields.io/github/stars/zhuwenbing/porkbun-ddns?style=for-the-badge&label=porkbun-ddns&logo=go&logoColor=white&color=00ADD8" alt="porkbun-ddns" />
       </a>
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/zhuwenbing/cloudflare-ddns-4padavan">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=zhuwenbing&repo=cloudflare-ddns-4padavan&theme=tokyonight&hide_border=true" />
+        <img src="https://img.shields.io/github/stars/zhuwenbing/cloudflare-ddns-4padavan?style=for-the-badge&label=cloudflare-ddns-4padavan&logo=gnubash&logoColor=white&color=4EAA25" alt="cloudflare-ddns-4padavan" />
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/zhuwenbing/dockerfiles">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=zhuwenbing&repo=dockerfiles&theme=tokyonight&hide_border=true" />
+        <img src="https://img.shields.io/github/stars/zhuwenbing/dockerfiles?style=for-the-badge&label=dockerfiles&logo=docker&logoColor=white&color=2496ED" alt="dockerfiles" />
       </a>
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/zhuwenbing/lyrics">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=zhuwenbing&repo=lyrics&theme=tokyonight&hide_border=true" />
+        <img src="https://img.shields.io/github/stars/zhuwenbing/lyrics?style=for-the-badge&label=lyrics&logo=github&logoColor=white&color=3B82F6" alt="lyrics" />
       </a>
     </td>
   </tr>
@@ -77,8 +77,8 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=zhuwenbing&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zhuwenbing&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=zhuwenbing&theme=tokyonight" alt="GitHub Stats" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=zhuwenbing&theme=tokyonight" alt="Top Languages" />
 
 <br/>
 
@@ -86,7 +86,7 @@
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=zhuwenbing&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
+<img src="https://ghchart.rshah.org/3B82F6/zhuwenbing" alt="GitHub Contributions" />
 
 </div>
 
